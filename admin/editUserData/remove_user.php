@@ -1,4 +1,5 @@
 <?php
+include('../../includes/authentication.php');
 $conn = mysqli_connect("localhost", "root", "", "billing");
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
