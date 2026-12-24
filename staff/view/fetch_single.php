@@ -1,5 +1,5 @@
-
 <?php
+include('../../includes/authenticationStaff.php');
 
 
 $connect = mysqli_connect("localhost", "root", "", "billing");
@@ -7,7 +7,7 @@ $connect = mysqli_connect("localhost", "root", "", "billing");
 if(isset($_GET["id"]))
 {
 
-  $id = $_GET['id'];
+  $id = (int) $_GET['id'];
 
   
 
